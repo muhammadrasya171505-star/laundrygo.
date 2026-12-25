@@ -11,23 +11,23 @@
 const tarifLayanan = {
     reguler: {
         nama: "Cuci Reguler",
-        harga: 11000
+        harga: 10000
     },
 
     kilat: {
         nama: "Cuci Kilat",
-        harga: 23000
+        harga: 25000
     },
 
     setrika: {
         nama: "Cuci dan Setrika",
-        harga: 14000
+        harga: 15000
     }
 };
 
 // Contoh biaya antar-jemput per pesanan.
 // Nilai ini hanya contoh dan dapat diubah.
-const biayaAntarJemput = 5000;
+const biayaAntarJemput = 8000;
 
 // Ganti dengan nomor WhatsApp kasir yang benar.
 // Gunakan kode negara 62 tanpa tanda + atau angka 0 di depan.
